@@ -11,6 +11,7 @@
 - puppet-dns
 - puppet-file_upload
 - puppet-firewall
+- puppet-frr
 - puppet-git
 - puppet-gnmic
 - puppet-imrs
